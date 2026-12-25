@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Kategori, timeline, galeri, dan FAQ Hackathon CUP.">
+    <title>Acara | Hackathon CUP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Hackathon CUP</a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-utama"
+                hidden>Menu</button>
+            <nav id="menu-utama" class="site-nav" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="acara.html" aria-current="page">Acara</a></li>
+                    <li><a href="kontak.html">Kontak</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Acara Hackathon CUP</h1>
+                <p>Kategori lomba, jadwal, dokumentasi, dan pertanyaan yang sering diajukan.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Kategori Lomba</h2>
+                <div class="grid">
+                    <article class="card">
+                        <h3>Game Dev</h3>
+                        <p>Buat gim sederhana yang seru dan bisa dimainkan.</p>
+                    </article>
+                    <article class="card">
+                        <h3>Web Dev</h3>
+                        <p>Bangun website yang responsif dan mudah digunakan.</p>
+                    </article>
+                    <article class="card">
+                        <h3>CTF</h3>
+                        <p>Pecahkan tantangan keamanan siber untuk menemukan flag.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <h2>Timeline</h2>
+                <div class="table-wrap" tabindex="0" role="region" aria-label="Tabel jadwal lomba">
+                    <table>
+                        <caption>Jadwal Hackathon CUP 2027</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Tahap</th>
+                                <th scope="col">Tanggal</th>
+                                <th scope="col">Tempat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Pendaftaran tim</th>
+                                <td>01-20 Februari 2027</td>
+                                <td>Online</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Technical meeting</th>
+                                <td>24 Februari 2027</td>
+                                <td>Online</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Babak penyisihan</th>
+                                <td>06 Maret 2027</td>
+                                <td>Online</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Babak final</th>
+                                <td>20 Maret 2027</td>
+                                <td>Kampus Uniska</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Pengumuman juara</th>
+                                <td>20 Maret 2027</td>
+                                <td>Kampus Uniska</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2>Galeri</h2>
+                <div class="grid">
+                    <figure>
+                        <img src="assets/img/galeri-pembukaan.svg"
+                            alt="Ilustrasi: pembicara di depan layar saat pembukaan lomba" width="600" height="400"
+                            loading="lazy">
+                        <figcaption>Pembukaan</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/galeri-tim.svg" alt="Ilustrasi: tiga anggota tim berkumpul di satu meja"
+                            width="600" height="400" loading="lazy">
+                        <figcaption>Kerja sama tim</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/galeri-coding.svg" alt="Ilustrasi: layar laptop berisi baris kode"
+                            width="600" height="400" loading="lazy">
+                        <figcaption>Sesi coding</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/galeri-presentasi.svg"
+                            alt="Ilustrasi: peserta mempresentasikan grafik hasil karya" width="600" height="400"
+                            loading="lazy">
+                        <figcaption>Presentasi karya</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/galeri-juri.svg" alt="Ilustrasi: tiga juri duduk di meja penilaian"
+                            width="600" height="400" loading="lazy">
+                        <figcaption>Penilaian juri</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="assets/img/galeri-juara.svg" alt="Ilustrasi: piala untuk pemenang lomba" width="600"
+                            height="400" loading="lazy">
+                        <figcaption>Juara</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container narrow">
+                <h2>Video Profil Lomba</h2>
+                <video controls preload="metadata" poster="assets/img/poster-video.jpg" width="1280" height="720">
+                    <source src="assets/media/profil-lomba.mp4" type="video/mp4">
+                    <track kind="captions" src="assets/media/profil-lomba.vtt" srclang="id" label="Indonesia" default>
+                    Browser Anda tidak mendukung video.
+                </video>
+                <p><strong>Transkrip:</strong> Selamat datang di Hackathon CUP. Tiga kategori: Game Dev, Web Dev, CTF.
+                    Bentuk tim berisi 3 orang. Daftar lewat halaman Kontak.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container narrow">
+                <h2>Pertanyaan Umum</h2>
+                <details class="faq">
+                    <summary>Siapa yang boleh ikut?</summary>
+                    <p>Mahasiswa aktif dari semua program studi.</p>
+                </details>
+                <details class="faq">
+                    <summary>Berapa jumlah anggota tim?</summary>
+                    <p>Satu tim berisi 3 orang.</p>
+                </details>
+                <details class="faq">
+                    <summary>Apakah boleh ikut lebih dari satu kategori?</summary>
+                    <p>Tidak. Setiap tim memilih satu kategori.</p>
+                </details>
+                <details class="faq">
+                    <summary>Bagaimana cara mendaftar?</summary>
+                    <p>Isi formulir pendaftaran di halaman Kontak.</p>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Hackathon CUP</p>
+            <p><a href="admin/index.html">Admin</a></p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>

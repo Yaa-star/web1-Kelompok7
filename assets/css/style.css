@@ -162,3 +162,4 @@ figcaption {
 @media (min-width: 1024px) {
   .profil { grid-template-columns: 1fr 1fr; align-items: center; }
 }
+
