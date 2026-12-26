@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Formulir pendaftaran dan kontak Hackathon CUP 2027.">
+
+    <title>Kontak | Hackathon CUP</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Poppins:wght@600;700&display=swap">
+
+    <!-- CSS utama -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header dan Navigasi -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a class="brand" href="index.html">Hackathon CUP</a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-utama" hidden>
+                Menu
+            </button>
+
+            <nav id="menu-utama" class="site-nav" aria-label="Navigasi utama">
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="acara.html">Acara</a></li>
+                    <li><a href="kontak.html" aria-current="page">Kontak</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Kontak dan Pendaftaran</h1>
+                <p>
+                    Daftarkan tim kamu dan bergabunglah dalam kompetisi
+                    Hackathon CUP 2027.
+                </p>
+            </div>
+        </section>
+
+        <!-- Formulir Pendaftaran -->
+        <section class="section">
+            <div class="container">
+
+                <h2>Formulir Pendaftaran</h2>
+                <p>
+                    Silakan isi formulir berikut dengan data yang benar.
+                    Satu tim terdiri dari 3 orang.
+                </p>
+
+                <form id="form-kontak" class="card" novalidate>
+
+                    <div>
+                        <label for="nama-ketua">Nama Ketua Tim</label>
+                        <input type="text" id="nama-ketua" name="nama-ketua" placeholder="Masukkan nama ketua tim"
+                            required>
+                    </div>
+
+                    <div>
+                        <label for="email">Alamat Email</label>
+                        <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                    </div>
+
+                    <div>
+                        <label for="nama-tim">Nama Tim</label>
+                        <input type="text" id="nama-tim" name="nama-tim" placeholder="Masukkan nama tim" required>
+                    </div>
+
+                    <div>
+                        <label for="kategori">Kategori Lomba</label>
+                        <select id="kategori" name="kategori" required>
+                            <option value="">-- Pilih Kategori --</option>
+                            <option value="Game Dev">Game Dev</option>
+                            <option value="Web Dev">Web Dev</option>
+                            <option value="CTF">CTF</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="anggota">Nama Anggota Tim</label>
+                        <textarea id="anggota" name="anggota" rows="4"
+                            placeholder="Tuliskan nama dua anggota tim lainnya" required></textarea>
+                    </div>
+
+                    <div>
+                        <label for="pesan">Pesan atau Pertanyaan</label>
+                        <textarea id="pesan" name="pesan" rows="4"
+                            placeholder="Tuliskan pesan atau pertanyaan (opsional)"></textarea>
+                    </div>
+
+                    <button class="menu-toggle" type="button">
+                        Kirim Pendaftaran
+                    </button>
+
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Informasi Kontak -->
+        <section class="section section-alt">
+            <div class="container">
+
+                <h2>Informasi Kompetisi</h2>
+
+                <div class="grid">
+
+                    <article class="card">
+                        <h3>Hackathon CUP 2027</h3>
+                        <p>
+                            Kompetisi pemrograman dengan kategori
+                            Game Dev, Web Dev, dan CTF.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Jumlah Anggota</h3>
+                        <p>
+                            Setiap tim wajib terdiri dari tiga orang
+                            peserta.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Tempat Pelaksanaan</h3>
+                        <p>
+                            Babak final dilaksanakan di Kampus Uniska.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Hackathon CUP</p>
+            <p><a href="admin/index.html">Admin</a></p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+
+</body>
+
+</html>
