@@ -9,7 +9,7 @@ if (tombolMenu) {
   });
 }
 
-// Validasi formulir pendaftaran
+// Validasi untuk formulir pendaftaran
 const form = document.querySelector("#form-kontak");
 if (form) {
   const status = document.querySelector("#status-form");
