@@ -163,3 +163,63 @@ figcaption {
   .profil { grid-template-columns: 1fr 1fr; align-items: center; }
 }
 
+/* Buat Halaman Acara */
+.narrow {
+  max-width: 760px;
+}
+
+/* biar Tabel bisa digeser di layar kecil */
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 480px;
+  border-collapse: collapse;
+  background: var(--warna-putih);
+}
+
+caption {
+  padding-bottom: 0.5rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #d1d5db;
+}
+
+thead th {
+  color: var(--warna-putih);
+  background: var(--warna-tua);
+}
+
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.faq {
+  margin-bottom: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: var(--warna-putih);
+  border-left: 4px solid var(--warna-aksen);
+  border-radius: 0.375rem;
+}
+
+.faq summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+ summary:focus-visible,
+.table-wrap:focus-visible {
+  outline: 3px solid var(--warna-aksen);
+  outline-offset: 2px;
+}
