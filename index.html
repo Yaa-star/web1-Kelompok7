@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Hackathon CUP 2027: lomba Game Dev, Web Dev, dan CTF untuk mahasiswa.">
+  <title>Beranda | Hackathon CUP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Poppins:wght@600;700&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <!-- Header dan navigasi (sama di semua halaman) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Hackathon CUP</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-utama" hidden>Menu</button>
+      <nav id="menu-utama" class="site-nav" aria-label="Navigasi utama">
+        <ul>
+          <li><a href="index.html" aria-current="page">Beranda</a></li>
+          <li><a href="tentang.html">Tentang</a></li>
+          <li><a href="acara.html">Acara</a></li>
+          <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bagian pembuka -->
+    <section class="hero">
+      <div class="container">
+        <h1>Hackathon CUP 2027</h1>
+        <p>Ready to fight in hackathon?.</p>
+        <p><a class="btn" href="kontak.html">Daftarkan tim</a></p>
+      </div>
+    </section>
+
+    <!-- Kategori lomba -->
+    <section class="section">
+      <div class="container">
+        <h2>Kategori Lomba</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Game Dev</h3>
+            <p>Buat gim yang seru dan bisa dimainkan.</p>
+          </article>
+          <article class="card">
+            <h3>Web Dev</h3>
+            <p>Bangun website yang responsif dan mudah digunakan.</p>
+          </article>
+          <article class="card">
+            <h3>CTF</h3>
+            <p>Pecahkan tantangan keamanan siber.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ajakan mendaftar -->
+    <section class="section section-alt">
+      <div class="container profil">
+        <div>
+          <h2>Siap Bertanding?</h2>
+          <p>Pendaftaran dibuka 01–20 Februari 2027. Satu tim berisi 3 orang.</p>
+          <p><a href="acara.html">Lihat jadwal lengkap</a></p>
+        </div>
+        <figure>
+          <!-- Simpan gambar berlisensi bebas sebagai assets/img/beranda.jpg -->
+          <img src="assets/img/beranda.jpg" alt="Tim peserta mengerjakan proyek bersama di satu meja" width="600" height="400">
+          <figcaption>Kerja tim saat lomba (ilustrasi)</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Hackathon CUP</p>
+      <p><a href="admin/index.html">Admin</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
