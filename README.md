@@ -1,42 +1,42 @@
-\# Hackathon CUP
+# Hackathon CUP
 
 Tugas Akhir Pemrograman Web 1 (TIF1303), Kelompok 07.
 
 
 
-\## Anggota
+## Anggota
 
-\- A: Muhammad Noor Arya Saputra (Ketua \& Integrator)
+- A: Muhammad Noor Arya Saputra (Ketua \& Integrator)
 
-\- B: Muhammad Azmi Azkia (Website Statis)
+- B: Muhammad Azmi Azkia (Website Statis)
 
-\- C: Aditya Hendy Novian (Dashboard Data)
+- C: Aditya Hendy Novian (Dashboard Data)
 
 
 
-\## Tautan
+## Tautan
 
 https://yaa-star.github.io/web1-kelompok07/
 
 
 
-\## Peta Halaman
+## Peta Halaman
 
-\- Website: index.html, tentang.html, acara.html, kontak.html
+- Website: index.html, tentang.html, acara.html, kontak.html
 
-\- Admin: admin/index.html, admin/data.html, admin/laporan.html
+- Admin: admin/index.html, admin/data.html, admin/laporan.html
 
 
 
-\## Cara Menjalankan
+## Cara Menjalankan
 
 Clone repository, lalu buka index.html di browser.
 
 
 
-\## Sumber Aset
+## Sumber Aset
 
-\- Bootstrap 5.3: https://getbootstrap.com
+- Bootstrap 5.3: https://getbootstrap.com
 
-\- Sumber gambar dan video: sedang dilengkapi
+- Sumber gambar dan video: sedang dilengkapi
 
