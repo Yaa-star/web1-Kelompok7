@@ -1,0 +1,22 @@
+/* Override Bootstrap Variables */
+:root {
+    --bs-primary: #176b87;
+    --bs-primary-rgb: 23, 107, 135;
+    --bs-secondary: #64ccc5;
+    --bs-secondary-rgb: 100, 204, 197;
+    --bs-body-bg: #f4f7fa;
+    --bs-body-color: #263238;
+    --bs-border-color: #dce3e8;
+    --bs-border-radius: 0.6rem;
+    --bs-border-radius-lg: 0.8rem;
+}
+
+/* Override tombol primary */
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: #12546b;
+    --bs-btn-hover-border-color: #12546b;
+    --bs-btn-active-bg: #10495d;
+    --bs-btn-active-border-color: #10495d;
+}
