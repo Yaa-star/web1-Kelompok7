@@ -24,12 +24,26 @@
             </p>
         </section>
         <div class="row mb-3">
-            <div class="col-md-6">
+            <div class="col-md-6 mb-3 mb-md-0">
                 <label for="searchTim" class="form-label">Cari Tim</label>
                 <input type="text" class="form-control" id="searchTim"
                     placeholder="Masukkan nama tim atau ketua tim...">
             </div>
+
+            <div class="col-md-4">
+                <label for="filterStatus" class="form-label">Filter Status</label>
+                <select class="form-select" id="filterStatus">
+                    <option value="">Semua Status</option>
+                    <option value="Terverifikasi">Terverifikasi</option>
+                    <option value="Menunggu">Menunggu</option>
+                    <option value="Ditolak">Ditolak</option>
+                </select>
+            </div>
         </div>
+
+        <p id="jumlahHasil" class="text-secondary" aria-live="polite">
+            Menampilkan 8 data peserta.
+        </p>
         <!-- Area tabel data peserta -->
         <section class="card shadow-sm">
             <div class="card-header bg-white py-3">
