@@ -1,22 +1,219 @@
-/* Override Bootstrap Variables */
 :root {
-    --bs-primary: #176b87;
-    --bs-primary-rgb: 23, 107, 135;
-    --bs-secondary: #64ccc5;
-    --bs-secondary-rgb: 100, 204, 197;
-    --bs-body-bg: #f4f7fa;
-    --bs-body-color: #263238;
-    --bs-border-color: #dce3e8;
-    --bs-border-radius: 0.6rem;
-    --bs-border-radius-lg: 0.8rem;
+    --bs-primary: #0d6efd;
+    --bs-primary-rgb: 13, 110, 253;
+
+    --bs-secondary: #6c757d;
+    --bs-secondary-rgb: 108, 117, 125;
+
+    --bs-body-bg: #ffffff;
+    --bs-body-color: #212529;
+
+    --bs-border-color: #dee2e6;
+
+    --bs-border-radius: 0.375rem;
+    --bs-border-radius-lg: 0.5rem;
 }
 
-/* Override tombol primary */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #ffffff;
+    color: #212529;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    min-width: 0;
+}
+
+.navbar {
+    background-color: #0d6efd !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffffff !important;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+.navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+aside {
+    min-height: calc(100vh - 56px);
+    background-color: #ffffff;
+    border-right: 1px solid #dee2e6;
+}
+
+.nav-pills .nav-link {
+    color: #0d6efd;
+    padding: 10px 16px;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.nav-pills .nav-link:hover {
+    background-color: #e9f2ff;
+    color: #0d6efd;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
+
+main h1,
+main h2,
+main h3 {
+    color: #212529;
+}
+
+main .text-secondary {
+    color: #6c757d !important;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    font-weight: 500;
+}
+
+.card-body {
+    padding: 1rem;
+}
+
 .btn-primary {
-    --bs-btn-bg: var(--bs-primary);
-    --bs-btn-border-color: var(--bs-primary);
-    --bs-btn-hover-bg: #12546b;
-    --bs-btn-hover-border-color: #12546b;
-    --bs-btn-active-bg: #10495d;
-    --bs-btn-active-border-color: #10495d;
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #0d6efd;
+    --bs-btn-border-color: #0d6efd;
+
+    --bs-btn-hover-color: #ffffff;
+    --bs-btn-hover-bg: #0b5ed7;
+    --bs-btn-hover-border-color: #0a58ca;
+
+    --bs-btn-active-color: #ffffff;
+    --bs-btn-active-bg: #0a58ca;
+    --bs-btn-active-border-color: #0a53be;
+}
+
+.btn {
+    border-radius: 5px;
+}
+
+.table {
+    --bs-table-border-color: #dee2e6;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    color: #212529;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+
+.form-control,
+.form-select {
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #86b7fe;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+.badge {
+    font-weight: 500;
+    padding: 0.45em 0.7em;
+}
+
+
+.modal-content {
+    border: none;
+    border-radius: 8px;
+}
+
+.modal-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.modal-footer {
+    border-top: 1px solid #dee2e6;
+}
+
+
+
+.alert {
+    border-radius: 6px;
+}
+
+.toast {
+    border-radius: 6px;
+}
+
+
+@media (max-width: 991.98px) {
+
+    aside {
+        min-height: auto;
+        border-right: none;
+    }
+
+    main {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    main {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    main h1 {
+        font-size: 1.5rem;
+    }
+
+    .table {
+        font-size: 0.85rem;
+    }
+
+    .btn {
+        font-size: 0.875rem;
+    }
+
 }
