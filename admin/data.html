@@ -13,10 +13,8 @@
 </head>
 
 <body>
-
-    <!-- Navbar -->
     <header>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-primary" aria-label="Navigasi atas">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
             <div class="container-fluid">
                 <a class="navbar-brand fw-bold" href="index.html">
                     Admin Hackathon CUP
@@ -31,13 +29,14 @@
                     <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
                             <a class="nav-link" href="data.html">
-                                Notifikasi <span class="badge text-bg-warning">3</span>
+                                Notifikasi
+                                <span class="badge text-bg-warning">3</span>
                             </a>
                         </li>
 
                         <li class="nav-item dropdown">
                             <button class="nav-link dropdown-toggle btn btn-link" type="button"
-                                data-bs-toggle="dropdown" aria-expanded="false">
+                                data-bs-toggle="dropdown">
                                 Akun
                             </button>
 
@@ -55,59 +54,29 @@
         </nav>
     </header>
 
-    <!-- Layout Dashboard -->
     <div class="container-fluid">
         <div class="row">
 
-            <!-- Sidebar -->
             <aside class="col-lg-2 p-0 border-end bg-white">
-
-                <button class="btn btn-outline-primary d-lg-none m-3" type="button" data-bs-toggle="offcanvas"
-                    data-bs-target="#sidebar" aria-controls="sidebar">
-                    Menu halaman
-                </button>
-
-                <div class="offcanvas-lg offcanvas-start" tabindex="-1" id="sidebar" role="region"
-                    aria-labelledby="judulSidebar">
-
-                    <div class="offcanvas-header">
-                        <h2 class="offcanvas-title fs-5" id="judulSidebar">
-                            Menu
-                        </h2>
-
-                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebar"
-                            aria-label="Tutup">
-                        </button>
-                    </div>
-
-                    <div class="offcanvas-body p-3">
-                        <nav class="nav nav-pills flex-column w-100" aria-label="Menu dashboard">
-
-                            <a class="nav-link" href="index.html">
-                                Ringkasan
-                            </a>
-
-                            <a class="nav-link active" aria-current="page" href="data.html">
-                                Data Peserta
-                            </a>
-
-                            <a class="nav-link" href="laporan.html">
-                                Laporan
-                            </a>
-
-                        </nav>
-                    </div>
+                <div class="p-3">
+                    <nav class="nav nav-pills flex-column" aria-label="Menu dashboard">
+                        <a class="nav-link" href="index.html">Ringkasan</a>
+                        <a class="nav-link active" href="data.html" aria-current="page">
+                            Data Peserta
+                        </a>
+                        <a class="nav-link" href="laporan.html">Laporan</a>
+                    </nav>
                 </div>
             </aside>
-
-            <!-- Konten utama -->
             <main class="col-lg-10 py-4 px-3 px-lg-4">
+
                 <section class="mb-4">
                     <h1 class="h3 fw-bold">Data Peserta</h1>
-                    <p class="text-secondary mb-0">
+                    <p class="text-secondary">
                         Kelola data tim yang mengikuti kompetisi Hackathon CUP 2027.
                     </p>
                 </section>
+
                 <div class="d-flex justify-content-between align-items-center mb-3">
                     <h2 class="h5 mb-0">Daftar Tim Peserta</h2>
 
@@ -116,6 +85,7 @@
                         + Tambah Peserta
                     </button>
                 </div>
+
                 <div class="row mb-3">
                     <div class="col-md-6 mb-3 mb-md-0">
                         <label for="searchTim" class="form-label">Cari Tim</label>
@@ -137,7 +107,7 @@
                 <p id="jumlahHasil" class="text-secondary" aria-live="polite">
                     Menampilkan 8 data peserta.
                 </p>
-                <!-- Area tabel data peserta -->
+
                 <section class="card shadow-sm">
                     <div class="card-header bg-white py-3">
                         <h2 class="h5 fw-bold mb-0">Daftar Tim Peserta</h2>
@@ -149,9 +119,7 @@
                     <div class="card-body">
                         <div class="table-responsive">
                             <table class="table table-hover table-bordered align-middle">
-                                <caption>
-                                    Daftar peserta Hackathon CUP 2027
-                                </caption>
+                                <caption>Daftar peserta Hackathon CUP 2027</caption>
 
                                 <thead class="table-light">
                                     <tr>
@@ -160,159 +128,284 @@
                                         <th scope="col">Kategori</th>
                                         <th scope="col">Ketua Tim</th>
                                         <th scope="col">Status</th>
+                                        <th scope="col">Aksi</th>
                                     </tr>
                                 </thead>
 
-                                <tbody>
-                                    <tr>
+                                <tbody id="tabelPeserta">
+
+                                    <tr data-id="TIM001">
                                         <th scope="row">1</th>
                                         <td>Code Warriors</td>
                                         <td>Web Dev</td>
                                         <td>Andi Pratama</td>
                                         <td><span class="badge bg-success">Terverifikasi</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM002">
                                         <th scope="row">2</th>
                                         <td>Pixel Studio</td>
                                         <td>Game Dev</td>
                                         <td>Budi Santoso</td>
                                         <td><span class="badge bg-warning text-dark">Menunggu</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM003">
                                         <th scope="row">3</th>
                                         <td>Cyber Squad</td>
                                         <td>CTF</td>
                                         <td>Citra Amelia</td>
                                         <td><span class="badge bg-success">Terverifikasi</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM004">
                                         <th scope="row">4</th>
                                         <td>Dev Hunters</td>
                                         <td>Web Dev</td>
                                         <td>Dimas Saputra</td>
                                         <td><span class="badge bg-danger">Ditolak</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM005">
                                         <th scope="row">5</th>
                                         <td>Game Changers</td>
                                         <td>Game Dev</td>
                                         <td>Eka Putri</td>
                                         <td><span class="badge bg-success">Terverifikasi</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM006">
                                         <th scope="row">6</th>
                                         <td>Root Access</td>
                                         <td>CTF</td>
                                         <td>Fajar Ramadhan</td>
                                         <td><span class="badge bg-warning text-dark">Menunggu</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM007">
                                         <th scope="row">7</th>
                                         <td>Code Breakers</td>
                                         <td>Web Dev</td>
                                         <td>Gita Lestari</td>
                                         <td><span class="badge bg-success">Terverifikasi</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
 
-                                    <tr>
+                                    <tr data-id="TIM008">
                                         <th scope="row">8</th>
                                         <td>Next Level</td>
                                         <td>Game Dev</td>
                                         <td>Hendra Wijaya</td>
                                         <td><span class="badge bg-warning text-dark">Menunggu</span></td>
+                                        <td class="text-nowrap">
+                                            <button type="button" class="btn btn-info btn-sm text-white"
+                                                data-bs-toggle="modal" data-bs-target="#modalDetailPeserta">
+                                                Detail
+                                            </button>
+                                            <button type="button" class="btn btn-danger btn-sm" data-bs-toggle="modal"
+                                                data-bs-target="#modalHapusPeserta">
+                                                Hapus
+                                            </button>
+                                        </td>
                                     </tr>
+
                                 </tbody>
                             </table>
                         </div>
                     </div>
                 </section>
-                <div class="modal fade" id="modalTambahPeserta" tabindex="-1" aria-labelledby="judulModalTambah"
-                    aria-hidden="true">
-
-                    <div class="modal-dialog modal-dialog-centered">
-                        <div class="modal-content">
-
-                            <div class="modal-header">
-                                <h2 class="modal-title fs-5" id="judulModalTambah">
-                                    Tambah Tim Peserta
-                                </h2>
-
-                                <button type="button" class="btn-close" data-bs-dismiss="modal"
-                                    aria-label="Tutup"></button>
-                            </div>
-
-                            <div class="modal-body">
-
-                                <form id="formTambahPeserta">
-
-                                    <div class="mb-3">
-                                        <label for="idTim" class="form-label">ID Tim</label>
-                                        <input type="text" class="form-control" id="idTim" required>
-                                    </div>
-
-                                    <div class="mb-3">
-                                        <label for="namaTim" class="form-label">Nama Tim</label>
-                                        <input type="text" class="form-control" id="namaTim" required>
-                                    </div>
-
-                                    <div class="mb-3">
-                                        <label for="kategoriTim" class="form-label">
-                                            Kategori
-                                        </label>
-                                        <select class="form-select" id="kategoriTim" required>
-                                            <option value="">Pilih Kategori</option>
-                                            <option value="Web Dev">Web Dev</option>
-                                            <option value="Game Dev">Game Dev</option>
-                                            <option value="CTF">CTF</option>
-                                        </select>
-                                    </div>
-
-                                    <div class="mb-3">
-                                        <label for="ketuaTim" class="form-label">
-                                            Ketua Tim
-                                        </label>
-                                        <input type="text" class="form-control" id="ketuaTim" required>
-                                    </div>
-
-                                    <div class="mb-3">
-                                        <label for="statusTim" class="form-label">
-                                            Status
-                                        </label>
-                                        <select class="form-select" id="statusTim" required>
-                                            <option value="">Pilih Status</option>
-                                            <option value="Terverifikasi">Terverifikasi</option>
-                                            <option value="Menunggu">Menunggu</option>
-                                            <option value="Ditolak">Ditolak</option>
-                                        </select>
-                                    </div>
-
-                                </form>
-
-                            </div>
-
-                            <div class="modal-footer">
-                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
-                                    Batal
-                                </button>
-
-                                <button type="submit" form="formTambahPeserta" class="btn btn-primary">
-                                    Simpan Data
-                                </button>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
 
             </main>
-            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-            <script src="js/data.js"></script>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalTambahPeserta" tabindex="-1" aria-labelledby="judulModalTambah" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="judulModalTambah">
+                        Tambah Tim Peserta
+                    </h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+
+                <div class="modal-body">
+                    <div id="pesanForm" class="alert alert-danger d-none" role="alert"></div>
+
+                    <form id="formTambahPeserta">
+                        <div class="mb-3">
+                            <label for="idTim" class="form-label">ID Tim</label>
+                            <input type="text" class="form-control" id="idTim" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="namaTim" class="form-label">Nama Tim</label>
+                            <input type="text" class="form-control" id="namaTim" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="kategoriTim" class="form-label">Kategori</label>
+                            <select class="form-select" id="kategoriTim" required>
+                                <option value="">Pilih Kategori</option>
+                                <option value="Web Dev">Web Dev</option>
+                                <option value="Game Dev">Game Dev</option>
+                                <option value="CTF">CTF</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="ketuaTim" class="form-label">Ketua Tim</label>
+                            <input type="text" class="form-control" id="ketuaTim" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="statusTim" class="form-label">Status</label>
+                            <select class="form-select" id="statusTim" required>
+                                <option value="">Pilih Status</option>
+                                <option value="Terverifikasi">Terverifikasi</option>
+                                <option value="Menunggu">Menunggu</option>
+                                <option value="Ditolak">Ditolak</option>
+                            </select>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                    <button type="submit" form="formTambahPeserta" class="btn btn-primary">Simpan Data</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalDetailPeserta" tabindex="-1" aria-labelledby="judulModalDetail" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="judulModalDetail">
+                        Detail Peserta
+                    </h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+
+                <div class="modal-body">
+                    <p><strong>ID Tim:</strong> <span id="detailID"></span></p>
+                    <p><strong>Nama Tim:</strong> <span id="detailNama"></span></p>
+                    <p><strong>Kategori:</strong> <span id="detailKategori"></span></p>
+                    <p><strong>Ketua Tim:</strong> <span id="detailKetua"></span></p>
+                    <p><strong>Status:</strong> <span id="detailStatus"></span></p>
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="modalHapusPeserta" tabindex="-1" aria-labelledby="judulModalHapus" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="judulModalHapus">
+                        Konfirmasi Hapus
+                    </h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+
+                <div class="modal-body">
+                    Apakah kamu yakin ingin menghapus tim
+                    <strong id="namaTimHapus"></strong>?
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                    <button type="button" class="btn btn-danger" id="btnKonfirmasiHapus">Ya, Hapus</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js"></script>
+
 </body>
 
 </html>
