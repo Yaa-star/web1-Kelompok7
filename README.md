@@ -28,7 +28,7 @@ Clone repository, lalu buka index.html di browser.
 [tautan YouTube]
 
 ## Sumber Aset
-- assets/img/beranda.jpg: Pexels, [tautan foto]
+- assets/img/beranda.jpg: Pexels, [[tautan foto]](https://www.pexels.com/id-id/foto/kode-pemrograman-di-layar-komputer-untuk-pengembangan-perangkat-lunak-41691718/)
 - assets/img/hackathon.jpg: ids.ac.id
 - Gambar galeri: pngtree.com dan gstatic.com
 - assets/media/videocontoh.mp4: https://youtu.be/blNu0g7IqkM
