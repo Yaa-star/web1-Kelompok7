@@ -1,7 +1,19 @@
-## Minggu ke-N (tanggal)
+# Logbook Kelompok 07
+
+## Minggu ke-1 (21–27 Desember 2026)
 | Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
 | --- | --- | --- | --- |
-| Muhammad Noor Arya Saputra | | | |
-| Muhammad Azmi Azkia | | | |
-| Aditya Hendy Novian | | | |
-Keputusan tim minggu ini:
+| Muhammad Noor Arya Saputra | Struktur folder dan file awal | Belum paham clone dan branch | Beranda dan dashboard |
+| Muhammad Azmi Azkia | Halaman Tentang, style.css, menu ponsel | [diisi] | Acara dan validasi formulir |
+| Aditya Hendy Novian | Tabel data dan pencarian, halaman Kontak | [diisi] | Filter dan modal |
+
+Keputusan tim minggu ini: [diisi]
+
+## Minggu ke-2 (28–31 Desember 2026)
+| Anggota | Yang dikerjakan | Kendala | Rencana minggu depan |
+| --- | --- | --- | --- |
+| Muhammad Noor Arya Saputra | Beranda, hitung mundur, ringkasan dashboard, README, GitHub Pages | Perintah Git dan salah ketik nama file | Laporan dan video |
+| Muhammad Azmi Azkia | Acara, validasi formulir, halaman Laporan, perbaikan gambar | [diisi] | laporan.js dan video |
+| Aditya Hendy Novian | Filter, modal tambah/detail/hapus, admin.css | [diisi] | Toast, warna identitas, video |
+
+Keputusan tim minggu ini: [diisi]
