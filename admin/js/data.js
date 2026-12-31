@@ -10,6 +10,32 @@ const formTambah = document.getElementById("formTambahPeserta");
 const pesanForm = document.getElementById("pesanForm");
 const btnKonfirmasiHapus = document.getElementById("btnKonfirmasiHapus");
 
+const elemenToast = document.getElementById("toastNotifikasi");
+const pesanToast = document.getElementById("pesanToast");
+
+const toastBootstrap = bootstrap.Toast.getOrCreateInstance(
+    elemenToast,
+    {
+        delay: 3000
+    }
+);
+
+function tampilkanToast(pesan, jenis) {
+    pesanToast.textContent = pesan;
+
+    // Mengatur warna toast
+    elemenToast.classList.remove("text-bg-success", "text-bg-danger");
+
+    if (jenis === "hapus") {
+        elemenToast.classList.add("text-bg-danger");
+    } else {
+        elemenToast.classList.add("text-bg-success");
+    }
+
+    toastBootstrap.show();
+}
+
+
 let barisYangAkanDihapus = null;
 
 function buatBadge(status) {
@@ -131,13 +157,18 @@ modalHapus.addEventListener("show.bs.modal", function (event) {
 
 btnKonfirmasiHapus.addEventListener("click", function () {
     if (barisYangAkanDihapus) {
+
         barisYangAkanDihapus.remove();
 
         barisYangAkanDihapus = null;
 
         tampilkanData();
 
-        bootstrap.Modal.getInstance(modalHapus).hide();
+        modalHapus.addEventListener("hidden.bs.modal", function () {
+            tampilkanToast("Peserta berhasil dihapus!", "hapus");
+        }, { once: true });
+
+        bootstrap.Modal.getOrCreateInstance(modalHapus).hide();
     }
 });
 
@@ -207,10 +238,16 @@ formTambah.addEventListener("submit", function (event) {
     );
 
     tabelPeserta.appendChild(barisBaru);
+
     formTambah.reset();
-    bootstrap.Modal.getInstance(
-        document.getElementById("modalTambahPeserta")
-    ).hide();
+
+    const modalTambah = document.getElementById("modalTambahPeserta");
+
+    modalTambah.addEventListener("hidden.bs.modal", function () {
+        tampilkanToast("Peserta berhasil ditambahkan!", "tambah");
+    }, { once: true });
+
+    bootstrap.Modal.getOrCreateInstance(modalTambah).hide();
 
     tampilkanData();
 });
